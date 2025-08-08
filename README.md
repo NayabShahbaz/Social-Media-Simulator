@@ -1,7 +1,5 @@
 
-# Social Media Simulator
-
-![Social Media](https://img.icons8.com/color/96/000000/social-media.png)
+# Social Media Simulator 📱 (Facebook Clone on Terminal)
 
 ## Overview
 
@@ -31,7 +29,7 @@ Welcome to the **Social Media Simulator**! This project simulates basic social m
 ### Prerequisites
 
 - Windows OS
-- C++ compiler (e.g., MSVC, MinGW)
+- C++ compiler
 
 ### Build & Run
 
@@ -41,17 +39,11 @@ Welcome to the **Social Media Simulator**! This project simulates basic social m
 
 ## Usage
 
-- Register new users
-- Create and manage posts
-- Add comments to posts
-- View user activity and associations
+- 👤 Register new users
+- 📝 Create and manage posts
+- 💬 Add comments to posts
+- 📊 View user activity and associations
 
-## Example Icons
-
-- ![User](https://img.icons8.com/color/48/000000/user.png) User
-- ![Post](https://img.icons8.com/color/48/000000/news.png) Post
-- ![Comment](https://img.icons8.com/color/48/000000/comments.png) Comment
-- ![Activity](https://img.icons8.com/color/48/000000/activity-history.png) Activity
 
 ## Author
 
